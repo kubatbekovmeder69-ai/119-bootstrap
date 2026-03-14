@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кофейня "Aroma"</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <style>
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://coffeeroom.by/wp-content/uploads/2024/09/krotov_studio_a_wide_coffee_cup_filled_with_a_frothy_cappucci_fc574572-0e64-4b02-b780-ad983197c037_0.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 160px 0;
+            margin-top: -76px;
+        }
+        .blur{
+            background-color: rgba(0, 0, 0, 0.4) !important;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1020;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top blur">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">☕ AROMA</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="">Меню</a></li>
+                    <li class="nav-item"><a class="nav-link" href="">О нас</a></li>
+                    <li class="nav-item"><a class="nav-link" href="">Заказать</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-2 fw-bold">Лучший кофе в твоём городе</h1>
+            <p class="lead italic">Начни утро со сладкого аромата</p>
+            <a href="#menu" class="btn btn-warning btn-lg mt-3">Смотреть меню</a>
+        </div>
+    </header>
+    <section id="menu" class="container my-5">
+        <h2 class="text-center mb-5">Наше Меню</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://elgreloo.com/images/pro-cappuccino-1.png" alt="Капучино">
+                    <div class="card-body">
+                        <h5 class="card-title">Капучино</h5>
+                        <p class="card-text">Классическое сочетание эспрессо и нежной молочной пенки.</p>
+                        <span class="badge bg-success">180 ₽</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://latazadecafe.com/wp-content/uploads/explora-la-variedad-de-tipos-de-cafe-y-descubre-sus-caracteristicas-unicas.jpg" class="card-img-top" alt="Раф">
+                    <div class="card-body">
+                        <h5 class="card-title">Лавандовый Раф</h5>
+                        <p class="card-text">Сливочный десертный напиток с легким ароматом цветов.</p>
+                        <span class="badge bg-success">250 ₽</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://th.bing.com/th/id/R.f63afcf79f543025f5b92b45842d9994?rik=yIpo8cvXqXhN%2fw&pid=ImgRaw&r=0" class="card-img-top" alt="Эспрессо">
+                    <div class="card-body">
+                        <h5 class="card-title">Эспрессо</h5>
+                        <p class="card-text">Заряд бодрости в одной маленькой, но крепкой чашке.</p>
+                        <span class="badge bg-success">120 ₽</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="bg-light py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <div class="bg-white p-4 rounded shadow">
+                        <h3 class="text-center mb-4">Забронировать стол</h3>
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label">Ваше имя</label>
+                                <input type="text" class="form-control" placeholder="Медер">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Телефон</label>
+                                <input type="tel" class="form-control" placeholder="+996701696906">
+                            </div>
+                            <button type="submit" class="btn btn-dark w-100">Отправить заявку</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p>Кофейня "Aroma" &copy; 2026 | Улица Несуществующая, 14</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net"></script>
+</body>
+</html>
